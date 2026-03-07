@@ -1,6 +1,6 @@
 #pragma once
 
-#ifndef BOOKSHOP_H
+//#ifndef BOOKSHOP_H
 #define BOOKSHOP_H
 
 #include<iostream>
@@ -92,4 +92,4 @@ void goBack2MainMenu();
 
 
 void showExitScreen(); 
-#endif
+//#endif
